@@ -1,0 +1,1 @@
+  const barData = result.type === 'cgpa' && result.semesters ? result.semesters.map((sem) = name: sem.name, GPA: sem.gpa, Credits: sem.totalCredits })) : [];

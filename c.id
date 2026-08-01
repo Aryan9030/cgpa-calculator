@@ -1,0 +1,1 @@
+  const removeCourse = (id) = if (courses.length === 1) return; setCourses(courses.filter((c) = !== id)); };

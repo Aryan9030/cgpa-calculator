@@ -1,0 +1,1 @@
+          <select value={course.grade} onChange={(e) =, 'grade', e.target.value)} className="input-field" style={{color: getGradeColor(course.grade)}}>

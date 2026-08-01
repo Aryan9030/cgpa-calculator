@@ -1,0 +1,1 @@
+  const updateCourse = (id, field, value) = setCourses(courses.map((c) = === id ? { ...c, [field]: value } : c))); };

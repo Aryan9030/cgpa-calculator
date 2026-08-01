@@ -1,0 +1,1 @@
+          <button className="btn-remove" onClick={() = disabled={courses.length === 1}><i className="fas fa-times"></i></button>

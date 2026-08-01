@@ -1,0 +1,1 @@
+            {result.semesters?.map((sem, index) =

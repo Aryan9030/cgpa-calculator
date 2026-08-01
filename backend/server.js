@@ -1,0 +1,12 @@
+const express = require("express");
+const cors = require("cors");
+const calculatorRoutes = require("./routes/calculator");
+const app = express();
+const PORT = process.env.PORT || 5000;
+app.use(cors());
+app.use(express.json());
+const storage = { sessions: {} };
+app.use((req, res, next) => { req.storage = storage; next(); });
+app.use("/api/calculator", calculatorRoutes);
+app.get("/api/health", (req, res) => { res.json({ status: "OK", message: "CGPA Calculator API is running", timestamp: new Date().toISOString() }); });
+app.listen(PORT, () => { console.log("Server running on http://localhost:" + PORT); });
